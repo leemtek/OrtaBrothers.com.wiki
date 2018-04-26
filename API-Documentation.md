@@ -6,3 +6,12 @@ The following are the APIs associated.
 | -------------    | -------------| 
 | /quote           | Calculates quote and sends to OB. |
 | /contact         | Handles the form at /contact |
+
+## /quote
+
+The body format is in JSON and has the following attributes.
+
+| Field                | Description |
+| -------------    | -------------| 
+| strName          | Calculates quote and sends to OB. |
+| strEmail         | Handles the form at /contact |
