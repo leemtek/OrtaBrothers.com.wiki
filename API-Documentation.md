@@ -2,7 +2,7 @@
 
 The following are the APIs associated.
 
-| API End Point    | Description |
+| API End Point    | Description  |
 | -------------    | -------------| 
 | /quote           | Calculates quote and sends to OB. |
 | /contact         | Handles the form at /contact |
@@ -11,11 +11,11 @@ The following are the APIs associated.
 
 The body format is in JSON and has the following attributes.
 
-| Field                 | Type            | Front-End        | Display   |
+| Field                 | Type            | Front-End        | Display       |
 | -------------         | -------------   | -------------    | ------------- |
-| full_name             | String          |                  | First & Last Name |
-| email                 | String          |                  | E-Mail |
-| phone_number          | String          |                  | Phone Number |
+| full_name             | String          | Textbox          | First & Last Name |
+| email                 | String          | Textbox          | E-Mail |
+| phone_number          | String          | Textbox          | Phone Number |
 | 3RoomsAndHallways     | Boolean         | Checkbox         | 3 Rooms & Hallways (no charge for hallways) |
 | eachBedroomAfter3     | Integer         | 0-10 Drop Down   | Each Bed Room After Three (any size) |
 | largeRooms            | Integer         | 0-10 Drop Down   | Living / Dining / Family / Loft (large rooms) |
