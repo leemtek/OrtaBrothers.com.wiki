@@ -11,7 +11,18 @@ The following are the APIs associated.
 
 The body format is in JSON and has the following attributes.
 
-| Field                | Description |
-| -------------    | -------------| 
-| strName          | Calculates quote and sends to OB. |
-| strEmail         | Handles the form at /contact |
+| Field                 | Type            | Front-End        | Display   |
+| -------------         | -------------   | -------------    | ------------- |
+| full_name             | String          |                  | First & Last Name |
+| email                 | String          |                  | E-Mail |
+| phone_number          | String          |                  | Phone Number |
+| 3RoomsAndHallways     | Boolean         | Checkbox         | 3 Rooms & Hallways (no charge for hallways) |
+| eachBedroomAfter3     | Integer         | 0-10 Drop Down   | Each Bed Room After Three (any size) |
+| largeRooms            | Integer         | 0-10 Drop Down   | Living / Dining / Family / Loft (large rooms) |
+| masterBedroomsAndBath | Integer         | 0-10 Drop Down   | Master Bedrooms with Bath |
+| staircase             | Integer         | 0-20 Drop Down   | Staircase (per step) |
+| areaRug               | Integer         | 0-20 Drop Down   | Area Rug (per rug) |
+
+
+
+
