@@ -7,7 +7,7 @@ The following are the APIs associated.
 | /quote           | Calculates quote and sends to OB. |
 | /contact         | Handles the form at /contact |
 
-## /quote
+## API: /quote
 
 The body format is in JSON and has the following attributes.
 
@@ -22,7 +22,11 @@ The body format is in JSON and has the following attributes.
 | masterBedroomsAndBath | Integer         | 0-10 Drop Down   | Master Bedrooms with Bath |
 | staircase             | Integer         | 0-20 Drop Down   | Staircase (per step) |
 | areaRug               | Integer         | 0-20 Drop Down   | Area Rug (per rug) |
-
+| HC3rooms              | Boolean         | Checkbox         | Heavy Cleaning (3 rooms) |
+| HCAddRoom             | Integer         | 0-10 Drop Down   | Each Additional Room |
+| HCAddLargeRoom        | Integer         | 0-10 Drop Down   | Each Additional Large Room |
+| DCAnySizeRoom         | Integer         | 0-10 Drop Down   | Any Size Room (RX-20) Each |
+| message               | String          | TextArea         | Have a question?  Please let us know! |
 
 
 
